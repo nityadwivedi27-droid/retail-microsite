@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="title" content="Retail Compliance & Clearance-to-Market Services │ Freyr" />
+<meta name="description" content="Accelerate retailer approvals with retail compliance, due diligence, product safety reviews, & clearance-to-market services for consumer products. Contact Freyr." />
+<title>Retail Compliance & Clearance-to-Market Services │ Freyr</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --freyr-blue:       #003087;
+    --freyr-blue-mid:   #0050B3;
+    --freyr-teal:       #00A3AD;
+    --freyr-teal-light: #E6F7F8;
+    --freyr-orange:     #F26522;
+    --freyr-gray-dark:  #1A1A2E;
+    --freyr-gray:       #4A4A68;
+    --freyr-gray-mid:   #8A8AA8;
+    --freyr-gray-light: #F4F6FB;
+    --freyr-white:      #FFFFFF;
+    --freyr-border:     #D8DCF0;
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 14px;
+    --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --max-w: 1180px;
+    --section-pad: 80px 0;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font-main); color: var(--freyr-gray-dark); background: var(--freyr-white); line-height: 1.6; font-size: 16px; }
+
+  .container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+  .section { padding: var(--section-pad); }
+  .section--alt { background: var(--freyr-gray-light); }
+  .section--dark { background: var(--freyr-blue); color: var(--freyr-white); }
+
+  h1,h2,h3,h4 { line-height: 1.25; font-weight: 700; }
+  h1 { font-size: clamp(1.75rem, 4vw, 2.8rem); color: var(--freyr-white); }
+  h2 { font-size: clamp(1.4rem, 3vw, 2rem); color: var(--freyr-blue); margin-bottom: 16px; }
+  h3 { font-size: 1.15rem; color: var(--freyr-blue); margin-bottom: 8px; }
+  h4 { font-size: 1rem; font-weight: 600; }
+  p  { color: var(--freyr-gray); margin-bottom: 14px; }
+
+  .eyebrow { display:inline-block; font-size:0.75rem; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:var(--freyr-teal); margin-bottom:10px; }
+  .eyebrow--white { color:#7FD6DB; }
+  .tag { display:inline-block; background:var(--freyr-teal-light); color:var(--freyr-teal); font-size:0.72rem; font-weight:600; padding:3px 10px; border-radius:20px; letter-spacing:0.06em; text-transform:uppercase; }
+
+  /* ── BUTTONS ── */
+  .btn { display:inline-block; padding:13px 28px; border-radius:var(--radius-sm); font-size:0.9rem; font-weight:600; text-decoration:none; cursor:pointer; transition:all 0.2s ease; border:2px solid transparent; white-space:nowrap; }
+  .btn-primary { background:var(--freyr-orange); color:var(--freyr-white); border-color:var(--freyr-orange); }
+  .btn-primary:hover { background:#d4561a; border-color:#d4561a; }
+  .btn-outline { background:transparent; color:var(--freyr-white); border-color:rgba(255,255,255,0.7); }
+  .btn-outline:hover { background:rgba(255,255,255,0.12); }
+  .btn-outline-blue { background:transparent; color:var(--freyr-blue); border-color:var(--freyr-blue); }
+  .btn-outline-blue:hover { background:var(--freyr-blue); color:var(--freyr-white); }
+  .btn-group { display:flex; gap:14px; flex-wrap:wrap; align-items:center; margin-top:28px; }
+
+  /* ── HEADER ── */
+  .site-header { background:var(--freyr-white); border-bottom:1px solid var(--freyr-border); position:sticky; top:0; z-index:100; }
+  .nav-inner { display:flex; align-items:center; justify-content:space-between; padding:16px 24px; max-width:var(--max-w); margin:0 auto; }
+  .logo-wrap { display:flex; align-items:center; gap:10px; text-decoration:none; }
+  .logo-mark { width:38px; height:38px; background:var(--freyr-blue); border-radius:6px; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:1rem; color:var(--freyr-white); letter-spacing:-1px; }
+  .logo-text { font-size:1.2rem; font-weight:700; color:var(--freyr-blue); letter-spacing:-0.02em; }
+  .logo-text span { color:var(--freyr-teal); }
+  .nav-links { display:flex; gap:28px; list-style:none; }
+  .nav-links a { font-size:0.875rem; font-weight:500; color:var(--freyr-gray-dark); text-decoration:none; transition:color 0.15s; }
+  .nav-links a:hover { color:var(--freyr-blue-mid); }
+
+  /* ── BREADCRUMB ── */
+  .breadcrumb { background:var(--freyr-blue); padding:10px 0; font-size:0.78rem; color:rgba(255,255,255,0.6); }
+  .breadcrumb a { color:rgba(255,255,255,0.7); text-decoration:none; }
+  .breadcrumb a:hover { color:var(--freyr-white); }
+  .breadcrumb span { margin:0 6px; }
+
+  /* ── HERO ── */
+  .hero { background:linear-gradient(135deg, var(--freyr-blue) 0%, #001a52 60%, #00304a 100%); padding:80px 0 70px; position:relative; overflow:hidden; }
+  .hero::before { content:''; position:absolute; right:-120px; top:-80px; width:500px; height:500px; border-radius:50%; background:radial-gradient(circle,rgba(0,163,173,0.18) 0%,transparent 70%); pointer-events:none; }
+  .hero-inner { display:grid; grid-template-columns:1fr 360px; gap:60px; align-items:center; position:relative; }
+  .hero-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(0,163,173,0.15); border:1px solid rgba(0,163,173,0.4); border-radius:20px; padding:6px 14px; font-size:0.75rem; font-weight:600; color:#7FD6DB; letter-spacing:0.08em; text-transform:uppercase; margin-bottom:20px; }
+  .hero-badge::before { content:'●'; color:var(--freyr-teal); font-size:0.55rem; }
+  .hero h1 { margin-bottom:18px; }
+  .hero-sub { font-size:1.05rem; color:rgba(255,255,255,0.78); line-height:1.65; margin-bottom:0; }
+  .hero-img-card { border-radius:var(--radius-lg); overflow:hidden; position:relative; box-shadow:0 20px 60px rgba(0,0,0,0.35); }
+  .hero-img-card img { width:100%; height:260px; object-fit:cover; display:block; }
+  .hero-img-overlay { position:absolute; bottom:0; left:0; right:0; background:linear-gradient(to top,rgba(0,30,80,0.88) 0%,transparent 100%); padding:20px 22px; }
+  .hero-img-overlay h4 { color:var(--freyr-white); font-size:0.95rem; margin-bottom:14px; }
+  .hero-img-overlay .btn { width:100%; text-align:center; display:block; margin-bottom:8px; }
+
+  /* ── ANCHOR NAV ── */
+  .anchor-nav { background:var(--freyr-white); border-bottom:2px solid var(--freyr-border); position:sticky; top:70px; z-index:90; }
+  .anchor-nav ul { display:flex; list-style:none; overflow-x:auto; gap:0; max-width:var(--max-w); margin:0 auto; padding:0 24px; }
+  .anchor-nav a { display:block; padding:14px 20px; font-size:0.82rem; font-weight:600; color:var(--freyr-gray); text-decoration:none; border-bottom:3px solid transparent; white-space:nowrap; transition:all 0.15s; }
+  .anchor-nav a:hover, .anchor-nav a.active { color:var(--freyr-blue); border-bottom-color:var(--freyr-teal); }
+
+  /* ── INTRO SECTION with image split ── */
+  .intro-split { display:grid; grid-template-columns:1fr 420px; gap:56px; align-items:start; margin-top:36px; }
+  .intro-strip { background:var(--freyr-teal-light); border-left:4px solid var(--freyr-teal); border-radius:var(--radius-sm); padding:22px 28px; margin:24px 0 0; color:var(--freyr-gray-dark); font-size:0.97rem; }
+  .intro-img { border-radius:var(--radius-lg); overflow:hidden; box-shadow:0 12px 40px rgba(0,48,135,0.13); position:relative; }
+  .intro-img img { width:100%; height:340px; object-fit:cover; display:block; }
+  .intro-img-caption { background:var(--freyr-blue); color:rgba(255,255,255,0.85); font-size:0.78rem; padding:10px 16px; text-align:center; }
+
+  /* ── CARDS / GRIDS ── */
+  .grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  .grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .card { background:var(--freyr-white); border:1px solid var(--freyr-border); border-radius:var(--radius-lg); padding:28px; transition:box-shadow 0.2s,border-color 0.2s; }
+  .card:hover { box-shadow:0 6px 24px rgba(0,48,135,0.1); border-color:var(--freyr-teal); }
+  .card-icon { width:46px; height:46px; background:var(--freyr-teal-light); border-radius:var(--radius-md); display:flex; align-items:center; justify-content:center; font-size:1.3rem; margin-bottom:16px; }
+
+  /* ── PROCESS with side image ── */
+  .process-layout { display:grid; grid-template-columns:1fr 340px; gap:56px; align-items:start; margin-top:36px; }
+  .process-steps { display:flex; flex-direction:column; gap:0; }
+  .step { display:grid; grid-template-columns:64px 1fr; gap:24px; padding:28px 0; border-bottom:1px solid var(--freyr-border); align-items:flex-start; }
+  .step:last-child { border-bottom:none; }
+  .step-num { width:48px; height:48px; background:var(--freyr-blue); color:var(--freyr-white); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1rem; font-weight:700; flex-shrink:0; margin-top:4px; }
+  .process-side { display:flex; flex-direction:column; gap:20px; position:sticky; top:140px; }
+  .process-side-img { border-radius:var(--radius-lg); overflow:hidden; box-shadow:0 10px 36px rgba(0,48,135,0.14); }
+  .process-side-img img { width:100%; height:220px; object-fit:cover; display:block; }
+  .process-cta-box { background:var(--freyr-teal-light); border:1px solid rgba(0,163,173,0.3); border-radius:var(--radius-lg); padding:24px; }
+  .process-cta-box h4 { color:var(--freyr-blue); margin-bottom:8px; }
+  .process-cta-box p { font-size:0.875rem; margin-bottom:16px; }
+
+  /* ── SERVICES LIST ── */
+  .service-item { background:var(--freyr-white); border:1px solid var(--freyr-border); border-left:4px solid var(--freyr-teal); border-radius:var(--radius-md); padding:22px 24px; margin-bottom:16px; transition:box-shadow 0.2s; }
+  .service-item:hover { box-shadow:0 4px 18px rgba(0,163,173,0.1); }
+
+  /* ── RETAILERS with image ── */
+  .retailers-layout { display:grid; grid-template-columns:1fr 300px; gap:48px; align-items:start; }
+  .retailers-img-stack { display:flex; flex-direction:column; gap:16px; position:sticky; top:140px; }
+  .retailers-img-stack img { width:100%; border-radius:var(--radius-lg); box-shadow:0 8px 28px rgba(0,48,135,0.13); object-fit:cover; }
+  .table-wrap { overflow-x:auto; border-radius:var(--radius-lg); border:1px solid var(--freyr-border); }
+  table { width:100%; border-collapse:collapse; font-size:0.9rem; }
+  thead { background:var(--freyr-blue); color:var(--freyr-white); }
+  thead th { padding:14px 18px; font-weight:600; text-align:left; }
+  tbody tr { border-bottom:1px solid var(--freyr-border); }
+  tbody tr:last-child { border-bottom:none; }
+  tbody tr:nth-child(even) { background:var(--freyr-gray-light); }
+  tbody td { padding:13px 18px; color:var(--freyr-gray); }
+  tbody td:first-child { font-weight:600; color:var(--freyr-gray-dark); }
+
+  /* ── CATEGORIES ── */
+  .cat-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .cat-item { background:var(--freyr-white); border:1px solid var(--freyr-border); border-radius:var(--radius-md); padding:18px 20px; display:flex; align-items:flex-start; gap:14px; }
+  .cat-icon { font-size:1.5rem; flex-shrink:0; margin-top:2px; }
+
+  /* ── WHY FREYR ── */
+  .why-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  .why-card { background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); border-radius:var(--radius-lg); padding:26px; transition:background 0.2s; }
+  .why-card:hover { background:rgba(255,255,255,0.1); }
+  .why-card .card-icon { background:rgba(0,163,173,0.2); }
+  .why-card h3 { color:var(--freyr-white); font-size:1rem; margin-bottom:8px; }
+  .why-card p  { color:rgba(255,255,255,0.7); font-size:0.875rem; margin:0; }
+
+  /* ── FAQ ── */
+  details { border-bottom:1px solid var(--freyr-border); padding:4px 0; }
+  details:first-of-type { border-top:1px solid var(--freyr-border); }
+  summary { padding:18px 0; cursor:pointer; font-weight:600; font-size:0.95rem; color:var(--freyr-gray-dark); list-style:none; display:flex; justify-content:space-between; align-items:center; gap:16px; }
+  summary::after { content:'+'; font-size:1.3rem; font-weight:300; color:var(--freyr-teal); flex-shrink:0; transition:transform 0.2s; }
+  details[open] summary::after { content:'−'; }
+  details p { padding:0 0 18px; font-size:0.9rem; color:var(--freyr-gray); }
+
+  /* ── CTA BANNER ── */
+  .cta-banner { background:linear-gradient(120deg,#002470 0%,var(--freyr-blue) 50%,#00304a 100%); border-radius:var(--radius-lg); padding:56px 48px; text-align:center; position:relative; overflow:hidden; }
+  .cta-banner::before { content:''; position:absolute; top:-60px; right:-60px; width:240px; height:240px; border-radius:50%; background:radial-gradient(circle,rgba(0,163,173,0.22) 0%,transparent 70%); }
+  .cta-banner h2 { color:var(--freyr-white); font-size:clamp(1.4rem,3vw,2rem); margin-bottom:10px; }
+  .cta-banner p  { color:rgba(255,255,255,0.75); max-width:560px; margin:0 auto 28px; }
+  .cta-banner .btn-group { justify-content:center; }
+
+  /* ── FOOTER ── */
+  .site-footer { background:#0A0F2C; color:rgba(255,255,255,0.6); padding:40px 0 24px; font-size:0.82rem; }
+  .footer-inner { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; }
+  .footer-logo { font-weight:700; font-size:1rem; color:var(--freyr-white); }
+  .footer-links { display:flex; gap:22px; }
+  .footer-links a { color:rgba(255,255,255,0.55); text-decoration:none; }
+  .footer-links a:hover { color:var(--freyr-white); }
+
+  /* ── IMAGE UTILITIES ── */
+  .img-rounded { border-radius:var(--radius-lg); overflow:hidden; }
+  .img-rounded img { width:100%; display:block; object-fit:cover; }
+  .img-caption { font-size:0.75rem; color:var(--freyr-gray-mid); text-align:center; margin-top:8px; font-style:italic; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width:900px) {
+    .hero-inner,.intro-split,.process-layout,.retailers-layout { grid-template-columns:1fr; }
+    .hero-img-card,.process-side,.retailers-img-stack { display:none; }
+    .grid-2,.grid-3,.cat-grid,.why-grid { grid-template-columns:1fr; }
+    .anchor-nav { top:56px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══ HEADER ══ -->
+<header class="site-header">
+  <nav class="nav-inner">
+    <a href="https://www.freyrsolutions.com" class="logo-wrap">
+      <div class="logo-mark">Fr</div>
+      <span class="logo-text">Freyr<span>Solutions</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#">Solutions</a></li>
+      <li><a href="#">Industries</a></li>
+      <li><a href="#">Resources</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+    <a href="#consult" class="btn btn-primary" style="font-size:0.85rem;">Get in Touch</a>
+  </nav>
+</header>
+
+<!-- ══ BREADCRUMB ══ -->
+<div class="breadcrumb">
+  <div class="container">
+    <a href="#">Home</a><span>›</span>
+    <a href="#">Chemicals &amp; Consumer Products</a><span>›</span>
+    Retail Compliance &amp; Clearance-to-Market
+  </div>
+</div>
+
+<!-- ══ HERO ══ -->
+<!-- Image 1: hero right panel — retail store / beauty shelf visual -->
+<section class="hero" id="overview">
+  <div class="container">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badge">Consumer Products Compliance</div>
+        <h1>Retail Due Diligence, Compliance &amp; Clearance-to-Market Services for Consumer Products</h1>
+        <p class="hero-sub">Help your consumer products meet retailer-specific requirements with expert compliance services — covering ingredient policy reviews, claims support, safety evaluation, and clearance-to-market documentation. Unlock market access and accelerate retailer approvals.</p>
+        <div class="btn-group">
+          <a href="#consult" class="btn btn-primary">Request a Consultation</a>
+          <a href="#checklist" class="btn btn-outline">Download Retail Readiness Checklist</a>
+        </div>
+      </div>
+      <!-- Hero image card: beauty/personal care retail shelf -->
+      <div class="hero-img-card">
+        <img
+          src="https://images.pexels.com/photos/3373736/pexels-photo-3373736.jpeg?auto=compress&cs=tinysrgb&w=720"
+          alt="Beauty and personal care products on retail shelf"
+          loading="eager"
+          onerror="this.closest('.hero-img-card').style.display='none'"
+        />
+        <div class="hero-img-overlay">
+          <h4>📋 Need help preparing for retailer submission?</h4>
+          <a href="#consult" class="btn btn-primary">Request a Consultation</a>
+          <a href="#checklist" class="btn btn-outline" style="margin-top:6px;">Download Checklist</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ANCHOR NAV ══ -->
+<nav class="anchor-nav">
+  <ul>
+    <li><a href="#overview" class="active">Overview</a></li>
+    <li><a href="#what-is">What Is Retail Compliance</a></li>
+    <li><a href="#process">Our Process</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#retailers">Retailers</a></li>
+    <li><a href="#categories">Categories</a></li>
+    <li><a href="#why-freyr">Why Freyr</a></li>
+    <li><a href="#faq">FAQs</a></li>
+  </ul>
+</nav>
+
+<!-- ══ INTRODUCTION with split image ══ -->
+<!-- Image 2: compliance checklist / supply chain transparency -->
+<section class="section" id="introduction">
+  <div class="container">
+    <span class="eyebrow">Why It Matters Now</span>
+    <h2>Introduction: Why Retail Compliance Matters Now</h2>
+    <div class="intro-split">
+      <div>
+        <p>Global retailers including Sephora, Walmart, Target, Amazon, Ulta Beauty, TikTok Shop, ALDI, and other major chains are implementing their own restricted substance lists (RSLs), clean ingredient standards, sustainability requirements, and product claims policies as part of their product acceptance process.</p>
+        <p>A product can be fully compliant with applicable regulations and still be rejected by a retailer. <strong>Consumer product due diligence is no longer optional — it is a prerequisite for market access.</strong></p>
+        <p>Retailers are under growing pressure from consumers, NGOs, regulatory bodies, and investors to ensure the safety and sustainability of the products they carry. A retailer's product assortment is a direct reflection of their brand — and accepting products that later trigger recalls, regulatory action, or consumer complaints creates significant reputational and financial risk.</p>
+        <div class="intro-strip">
+          Freyr supports consumer product compliance programmes across household, beauty &amp; personal care, OTC, and wellness categories — helping clients address compliance gaps, streamline documentation, and facilitate successful product acceptance by retailers and major e-commerce marketplaces.
+        </div>
+      </div>
+      <!-- Side image: supply chain / ingredient transparency -->
+      <div>
+        <div class="intro-img">
+          <img
+            src="https://images.pexels.com/photos/7176319/pexels-photo-7176319.jpeg?auto=compress&cs=tinysrgb&w=640"
+            alt="Regulatory compliance documentation and ingredient review"
+            loading="lazy"
+            onerror="this.closest('.intro-img').style.display='none'"
+          />
+          <div class="intro-img-caption">Retailer compliance demands ingredient transparency and full documentation readiness</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHAT IS RETAIL COMPLIANCE ══ -->
+<section class="section section--alt" id="what-is">
+  <div class="container">
+    <span class="eyebrow">Understanding the Landscape</span>
+    <h2>What Is Retail Compliance?</h2>
+    <p>Retail compliance refers to the process by which consumer products are assessed against a retailer's own ingredient policies, safety standards, claims requirements, and documentation expectations before being listed or sold in that retailer's stores or online marketplace.</p>
+    <p>Unlike regulatory compliance — mandated by governments — retail compliance is driven by the retailer's own corporate commitments to consumer safety, sustainability, ingredient transparency, and brand values. Each retailer may have unique requirements that often go beyond what the law requires.</p>
+
+    <h3 style="margin-top:32px;">Key Areas of Retail Compliance</h3>
+    <div class="grid-2" style="margin-top:20px;">
+      <div class="card">
+        <div class="card-icon">⚗️</div>
+        <h3>Restricted Substance Lists (RSLs)</h3>
+        <p>Specific ingredients banned or restricted by the retailer, including PFAS, phthalates, heavy metals, formaldehyde donors, and fragrance allergens.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🌿</div>
+        <h3>Clean Beauty &amp; Sustainability Standards</h3>
+        <p>Sephora Clean Standards, Target Clean, Walmart Sustainability Commitments, and other retailer-specific programs.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📋</div>
+        <h3>Product Claims Substantiation</h3>
+        <p>Non-toxic, free-from, eco-friendly, cruelty-free — all claims must be substantiated against retailer and market standards.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔬</div>
+        <h3>Product Safety Documentation</h3>
+        <p>Toxicological Risk Assessments, SDS authoring, CoA, supplier declarations, and regulatory alignment across Prop 65, REACH, EU Cosmetics.</p>
+      </div>
+    </div>
+
+    <h2 style="margin-top:56px;">Why Do Consumer Products Get Rejected by Retailers?</h2>
+    <p>Regulatory approval does not guarantee retailer acceptance. Common reasons include:</p>
+    <div class="grid-3" style="margin-top:20px;">
+      <div class="card"><span class="tag">Ingredients</span><h3 style="margin-top:12px;">Restricted Ingredient Identified</h3><p>PFAS, phthalates, formaldehyde donors, heavy metals, parabens, microplastics, fragrance allergens flagged on retailer RSL.</p></div>
+      <div class="card"><span class="tag">Claims</span><h3 style="margin-top:12px;">Unsupported Product Claims</h3><p>'Non-toxic', 'natural', 'safe', 'eco-friendly' used without substantiation — a leading cause of retailer rejection.</p></div>
+      <div class="card"><span class="tag">Documentation</span><h3 style="margin-top:12px;">Missing Safety Documentation</h3><p>No SDS, incomplete supplier declarations, missing TRA, absent PFAS attestations or certifications.</p></div>
+      <div class="card"><span class="tag">Regulatory</span><h3 style="margin-top:12px;">Proposition 65 Concerns</h3><p>Listed substances detected above California safe harbour limits — a critical barrier for US retail access.</p></div>
+      <div class="card"><span class="tag">Labelling</span><h3 style="margin-top:12px;">Packaging Non-Compliance</h3><p>Incorrect labelling, missing disclosures, or packaging that doesn't meet retailer-specific requirements.</p></div>
+      <div class="card"><span class="tag">Safety</span><h3 style="margin-top:12px;">Missing Safety Substantiation</h3><p>No toxicological risk assessment or safety evaluation on file — increasingly a mandatory prerequisite.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROCESS with sticky side image ══ -->
+<!-- Image 3: scientist/toxicologist lab testing -->
+<section class="section" id="process">
+  <div class="container">
+    <span class="eyebrow">How We Work</span>
+    <h2>Our Retailer Due Diligence &amp; Clearance-to-Market Process</h2>
+    <p>Freyr follows a structured, repeatable methodology to help clients achieve retail readiness efficiently — transforming compliance from a barrier into a competitive advantage.</p>
+    <div class="process-layout">
+      <div class="process-steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div><h3>Review Product &amp; Retailer Requirements</h3><p>We begin by understanding your product formulation, target retailers, and the specific compliance programmes applicable to each retail channel — mapping RSLs, clean standards, and documentation expectations to build a clear retailer requirements assessment.</p></div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div><h3>Conduct Retail Compliance Assessment</h3><p>We assess your product against retailer ingredient policies, applicable regulations (Proposition 65, REACH, EU Cosmetics Regulation), and documentation requirements — identifying all gaps before submission.</p></div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div><h3>Gather Compliance Evidence</h3><p>We advise on obtaining missing supplier declarations, safety data, testing results, certifications, and technical documentation necessary to close identified gaps.</p></div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div><h3>Support Remediation</h3><p>Where gaps require action — whether reformulation, label revision, or additional safety testing — our regulatory and toxicology specialists support the remediation process from start to finish.</p></div>
+        </div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <div><h3>Verify Retail Readiness</h3><p>We conduct a final compliance verification review to confirm that all retailer requirements have been addressed and the product documentation package is complete.</p></div>
+        </div>
+        <div class="step">
+          <div class="step-num">6</div>
+          <div><h3>Issue Clearance-to-Market Documentation</h3><p>Upon satisfactory review, Freyr issues a Clearance to Supply or Market confirmation — indicating the product's readiness for retailer submission or commercial distribution.</p></div>
+        </div>
+      </div>
+      <!-- Sticky side: lab/scientist image + CTA -->
+      <div class="process-side">
+        <div class="process-side-img">
+          <img
+            src="https://images.pexels.com/photos/3825572/pexels-photo-3825572.jpeg?auto=compress&cs=tinysrgb&w=560"
+            alt="Toxicologist reviewing cosmetic product safety formulation in laboratory"
+            loading="lazy"
+            onerror="this.closest('.process-side-img').style.display='none'"
+          />
+        </div>
+        <p class="img-caption">Freyr's toxicologists and regulatory specialists review product safety at every stage</p>
+        <div class="process-cta-box">
+          <h4>Not sure where your product stands?</h4>
+          <p>Download our free Consumer Product Retail Compliance Readiness Checklist — 25 critical requirements before retailer submission.</p>
+          <a href="#checklist" class="btn btn-outline-blue" style="width:100%;text-align:center;display:block;">Download Free Checklist</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SERVICES ══ -->
+<section class="section section--alt" id="services">
+  <div class="container">
+    <span class="eyebrow">What We Offer</span>
+    <h2>Our Retail Compliance Services</h2>
+    <p>A comprehensive suite of compliance services for retail consumer product companies — covering every stage of the retailer approval process, from initial ingredient review through to clearance-to-market documentation.</p>
+    <div style="margin-top:32px;">
+      <div class="service-item"><h3>Retailer Ingredient Policy Assessment</h3><p>Comprehensive review of formulations against retailer RSLs, clean beauty standards, sustainability requirements, and 'free-from' ingredient policies — covering PFAS, phthalates, formaldehyde donors, heavy metals, microplastics, Proposition 65 substances, and other retailer-focused restricted ingredients.</p></div>
+      <div class="service-item"><h3>Retail Readiness Gap Assessment</h3><p>Identify formulation, labelling, ingredient, safety, and documentation gaps prior to retailer submission — minimising onboarding delays, compliance risks, and potential reformulation requirements. Ideal for brands entering new retail channels.</p></div>
+      <div class="service-item"><h3>Retail Label &amp; Claims Compliance</h3><p>Evaluation of clean, natural, sustainability, non-toxic, and overall product labelling claims in line with retailer-specific requirements and market expectations — with guided remediation where claims cannot be supported.</p></div>
+      <div class="service-item"><h3>Product Safety &amp; Toxicology Support</h3><p>Toxicological Risk Assessments (TRA), ingredient risk assessment, safety substantiation, impurities assessments including California Proposition 65 reviews, SDS authoring, and related product stewardship services — providing the scientific rigour required to defend product safety to retailers and regulators alike.</p></div>
+      <div class="service-item"><h3>Gap Assessment &amp; Compliance Review</h3><p>Detailed gap analyses to identify missing regulatory documentation, certifications, declarations, safety information, and analytical testing requirements against retailer-specific compliance programmes and applicable regulations including REACH, EU Cosmetics, TSCA, and FDA.</p></div>
+      <div class="service-item"><h3>Documentation &amp; Data Advisory</h3><p>Advising clients on the appropriate approach to obtain missing documents, technical information, supplier declarations, certifications, and other compliance evidence necessary to meet retailer and regulatory requirements.</p></div>
+      <div class="service-item"><h3>Ongoing Compliance Support</h3><p>Continued regulatory support to address retailer queries, corrective actions, remediation activities, and evolving compliance requirements across global markets — keeping your portfolio current as retailer standards update.</p></div>
+      <div class="service-item"><h3>Issuance of Clearance to Supply or Clearance to Market Statement</h3><p>A formal compliance confirmation based on the review of submitted documentation and available compliance evidence — providing assurance of retail readiness to your commercial and regulatory teams, and the mandatory final stage before retailer submission.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ RETAILERS with side images ══ -->
+<!-- Image 4: retail store aisle / product shelf -->
+<section class="section" id="retailers">
+  <div class="container">
+    <span class="eyebrow">Retailers We Support</span>
+    <h2>Global Retailer Coverage</h2>
+    <p>Freyr has experience supporting compliance reviews against the requirements of major global retailers and e-commerce marketplaces.</p>
+    <div class="retailers-layout" style="margin-top:28px;">
+      <div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Retailer</th><th>Key Standard / Programme</th><th>Focus Area</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Sephora</td><td>Sephora Clean Standards</td><td>Restricted ingredients, clean claims</td></tr>
+              <tr><td>Walmart</td><td>Walmart Chemicals Policy</td><td>Chemicals of concern, RSL alignment</td></tr>
+              <tr><td>Target</td><td>Target Clean Programme</td><td>Clean ingredient standards</td></tr>
+              <tr><td>Amazon</td><td>Amazon Product Compliance</td><td>Product safety, documentation</td></tr>
+              <tr><td>Ulta Beauty</td><td>Ulta Conscious Beauty</td><td>Free-from standards, sustainability</td></tr>
+              <tr><td>TikTok Shop</td><td>Platform Safety Requirements</td><td>Product safety documentation</td></tr>
+              <tr><td>ALDI</td><td>ALDI Product Safety Standards</td><td>Restricted substance compliance</td></tr>
+              <tr><td>Whole Foods</td><td>Premium Body Care Standards</td><td>Natural and clean ingredient standards</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <!-- Side images: beauty retail shelf -->
+      <div class="retailers-img-stack">
+        <img
+          src="https://images.pexels.com/photos/3962285/pexels-photo-3962285.jpeg?auto=compress&cs=tinysrgb&w=480"
+          alt="Skincare products on supermarket retail shelf"
+          loading="lazy"
+          style="height:200px;"
+          onerror="this.style.display='none'"
+        />
+        <img
+          src="https://images.pexels.com/photos/3735218/pexels-photo-3735218.jpeg?auto=compress&cs=tinysrgb&w=480"
+          alt="Consumer beauty products at retail store"
+          loading="lazy"
+          style="height:160px;"
+          onerror="this.style.display='none'"
+        />
+        <p class="img-caption">Freyr helps brands gain acceptance at major global retail channels</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CATEGORIES ══ -->
+<section class="section section--alt" id="categories">
+  <div class="container">
+    <span class="eyebrow">Product Coverage</span>
+    <h2>Product Categories Supported</h2>
+    <p>Freyr's retail compliance expertise spans a broad range of consumer product categories.</p>
+    <div class="cat-grid" style="margin-top:28px;">
+      <div class="cat-item"><div class="cat-icon">💄</div><div><h4>Beauty &amp; Personal Care</h4><p style="font-size:0.85rem;margin:0;color:var(--freyr-gray);">Skincare, haircare, body care, cosmetics, colour cosmetics, sun care, oral care</p></div></div>
+      <div class="cat-item"><div class="cat-icon">🧴</div><div><h4>Household &amp; Cleaning Products</h4><p style="font-size:0.85rem;margin:0;color:var(--freyr-gray);">Household cleaners, laundry products, disinfectants, air fresheners, surface care</p></div></div>
+      <div class="cat-item"><div class="cat-icon">💊</div><div><h4>OTC &amp; Wellness Products</h4><p style="font-size:0.85rem;margin:0;color:var(--freyr-gray);">Over-the-counter health products, vitamins, supplements, wellness formulations</p></div></div>
+      <div class="cat-item"><div class="cat-icon">🕯️</div><div><h4>Fragrance &amp; Home Care</h4><p style="font-size:0.85rem;margin:0;color:var(--freyr-gray);">Fine fragrance, home fragrance, candles, reed diffusers, scented products</p></div></div>
+      <div class="cat-item"><div class="cat-icon">👶</div><div><h4>Baby Care Products</h4><p style="font-size:0.85rem;margin:0;color:var(--freyr-gray);">Baby skincare, bath products, wipes, nappy care, baby wellness</p></div></div>
+      <div class="cat-item"><div class="cat-icon">🐾</div><div><h4>Pet Care &amp; Other Consumer Products</h4><p style="font-size:0.85rem;margin:0;color:var(--freyr-gray);">Pet care formulations, consumer sprays, multi-surface products with consumer safety claims</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHY FREYR ══ -->
+<section class="section section--dark" id="why-freyr">
+  <div class="container">
+    <span class="eyebrow eyebrow--white">Why Choose Us</span>
+    <h2 style="color:var(--freyr-white);margin-bottom:10px;">Why Choose Freyr Solutions</h2>
+    <p style="color:rgba(255,255,255,0.7);margin-bottom:40px;max-width:640px;">Our cross-functional team of regulatory specialists, toxicologists, and product stewardship experts supports compliance managers, regulatory affairs leads, product development teams, and brand owners throughout the retail readiness journey.</p>
+    <div class="why-grid">
+      <div class="why-card"><div class="card-icon">🌍</div><h3>Global Regulatory Expertise</h3><p>Deep expertise across US, EU, UK, and global markets — covering both regulatory compliance frameworks and the retailer standards that operate alongside them.</p></div>
+      <div class="why-card"><div class="card-icon">🔬</div><h3>Toxicology &amp; Product Stewardship</h3><p>Our toxicologists and product stewardship specialists provide the scientific credibility needed to support safety substantiation and retailer challenge responses.</p></div>
+      <div class="why-card"><div class="card-icon">🏪</div><h3>Retailer Policy Intelligence</h3><p>We maintain up-to-date knowledge of evolving retailer programmes — from Sephora Clean Standards to the Walmart Chemicals Policy — so your compliance stays current.</p></div>
+      <div class="why-card"><div class="card-icon">📄</div><h3>End-to-End Compliance Services</h3><p>From initial ingredient risk assessment through to clearance-to-market documentation — one expert partner across the entire retail readiness process.</p></div>
+      <div class="why-card"><div class="card-icon">🌐</div><h3>Multi-Market Capabilities</h3><p>Supporting consumer product companies seeking retail access across North America, Europe, Asia-Pacific, and other global markets with region-specific regulatory mapping.</p></div>
+      <div class="why-card"><div class="card-icon">⚡</div><h3>Speed to Market Focus</h3><p>Our structured methodology and experienced team help reduce time-to-compliance — keeping your product launch timelines and retail onboarding schedules on track.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ ══ -->
+<section class="section" id="faq">
+  <div class="container">
+    <span class="eyebrow">Common Questions</span>
+    <h2>Frequently Asked Questions</h2>
+    <div style="max-width:820px;margin-top:32px;">
+      <details><summary>What is retailer due diligence for consumer products?</summary><p>Retailer due diligence is the process by which retailers assess products against their own safety, ingredient, and sustainability standards before allowing those products to be listed and sold in their stores or on their platforms. It is separate from — and in addition to — regulatory compliance.</p></details>
+      <details><summary>Why do retailers conduct compliance reviews before accepting products?</summary><p>Retailers are accountable to their customers, investors, and regulators for the safety and quality of products they sell. A product recall or safety incident linked to a retailer's shelves carries significant reputational and financial consequences. Compliance reviews help retailers manage that risk proactively.</p></details>
+      <details><summary>What documents are needed for a retailer compliance review?</summary><p>Requirements vary by retailer, but typically include: a full ingredient list (INCI or chemical nomenclature), Safety Data Sheet (SDS), Toxicological Risk Assessment (TRA), Certificate of Analysis (CoA), supplier declarations, PFAS attestation, cruelty-free or sustainability certifications (where applicable), and label proofs. Freyr can advise on the complete documentation package required for your specific retailer.</p></details>
+      <details><summary>What is a retail readiness assessment and what does it cover?</summary><p>A retail compliance assessment is a structured evaluation of your product — covering formulation, labelling, claims, documentation, and safety substantiation — against the requirements of one or more target retailers. The outcome is a gap report identifying what needs to be addressed before retailer submission.</p></details>
+      <details><summary>How do Restricted Substance Lists (RSLs) affect product launch?</summary><p>If your formulation contains substances on a retailer's restricted substance list, your product will likely be rejected or require reformulation before listing. RSLs vary by retailer and are updated regularly, making proactive monitoring and early-stage formulation review essential for avoiding launch delays.</p></details>
+      <details><summary>What is the difference between retail compliance and regulatory compliance?</summary><p>Regulatory compliance is mandated by law and enforced by government bodies (e.g., FDA, EU regulatory authorities). Retail compliance is driven by a retailer's own corporate standards and policies, which often exceed legal minimums. A product can be fully regulatory compliant but still fail a retailer compliance review.</p></details>
+      <details><summary>What is a Clearance-to-Market (CtM) statement?</summary><p>A Clearance-to-Market assessment is a comprehensive review of all available product compliance documentation and evidence, culminating in a formal statement confirming that the product is compliant and ready for retailer submission or commercial distribution. Freyr issues CtM statements following a thorough documentation and safety review.</p></details>
+      <details><summary>How can companies prepare products for retailer onboarding?</summary><p>Early preparation is key. Before approaching a retailer, conduct a retail compliance assessment against their RSL and requirements, review all claims for substantiation, ensure your documentation package is complete, and verify your formulation is free from substances of concern. Freyr's retail compliance team can support all of these steps.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="section section--alt" id="consult">
+  <div class="container">
+    <div class="cta-banner">
+      <span class="eyebrow eyebrow--white">Get Started</span>
+      <h2>Ready to Get Your Products Retailer-Ready?</h2>
+      <p>Speak to a Freyr retail compliance specialist today. Our team can assess your specific retailer requirements and build a clear path to Clearance to Market.</p>
+      <div class="btn-group">
+        <a href="#" class="btn btn-primary">Schedule a Retail Compliance Consultation</a>
+        <a href="#" class="btn btn-outline">Request a Clearance-to-Market Review</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">Freyr<span style="color:var(--freyr-teal)">Solutions</span></div>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Sitemap</a>
+      </div>
+      <div>© 2026 Freyr Solutions. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.anchor-nav a');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(l => l.classList.remove('active'));
+        const active = document.querySelector(`.anchor-nav a[href="#${entry.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-30% 0px -60% 0px' });
+  sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>
